@@ -15,3 +15,5 @@ lib/
 
 # IDE
 .vscode/
+__pycache__/
+*.pyc
