@@ -6,3 +6,4 @@ pyvis
 cassandra-driver
 pymongo
 redis
+pyasyncore; python_version >= "3.12"
