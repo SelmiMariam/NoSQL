@@ -4,3 +4,4 @@ pandas
 plotly
 pyvis
 cassandra-driver
+pymongo
